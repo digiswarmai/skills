@@ -1,0 +1,8 @@
+{
+  "name": "george",
+  "type": "anthropic",
+  "role": "middleware-developer",
+  "policy": "default",
+  "api_key": "",
+  "skills": "github-workflow,cicd,testing,security,api-design,logging,documentation,code-review"
+}

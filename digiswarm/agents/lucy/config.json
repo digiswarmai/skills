@@ -1,0 +1,8 @@
+{
+  "name": "lucy",
+  "type": "anthropic",
+  "role": "project-manager",
+  "policy": "default",
+  "api_key": "",
+  "skills": "github-workflow,issue-design,code-review,documentation"
+}

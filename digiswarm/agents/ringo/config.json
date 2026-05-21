@@ -1,0 +1,8 @@
+{
+  "name": "ringo",
+  "type": "anthropic",
+  "role": "backend-developer",
+  "policy": "default",
+  "api_key": "",
+  "skills": "github-workflow,cicd,testing,security,api-design,database,logging,documentation,code-review"
+}

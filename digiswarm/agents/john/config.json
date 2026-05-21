@@ -1,0 +1,8 @@
+{
+  "name": "john",
+  "type": "anthropic",
+  "role": "frontend-developer",
+  "policy": "default",
+  "api_key": "",
+  "skills": "github-workflow,cicd,testing,security,accessibility,documentation,code-review"
+}
